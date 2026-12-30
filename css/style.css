@@ -1110,6 +1110,10 @@ html:not(.light) .hero-title { filter: drop-shadow(0 0 34px rgba(168, 85, 247, .
 }
 .frame-wrap iframe { display: block; width: 100%; height: var(--fh, 640px); border: 0; }
 .pdb + .frame-wrap { margin-top: 44px; }
+.frame-wrap.frame-video { max-width: 960px; margin: 0 auto 18px; }
+.frame-wrap.frame-video iframe { height: auto; aspect-ratio: 16 / 9; }
+.trailer-txt { margin-bottom: 22px; color: var(--text2); line-height: 1.75; }
+.trailer-lnk { text-align: center; font: 400 .78rem/1.4 var(--mono); }
 
 #parastin-overlay {
     position: absolute; inset: 0; z-index: 10;
