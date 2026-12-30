@@ -290,7 +290,7 @@
             <div class="sep" data-i18n="incanta.sep.trailer">// VERSION NUMÉRIQUE - TRAILER</div>
             <p class="trailer-txt" data-i18n="incanta.trailer.desc">Je développe une adaptation numérique d'IN CANTA. La build est en cours : en voici un premier trailer.</p>
             <div class="frame-wrap frame-video">
-                <iframe data-src="https://www.youtube-nocookie.com/embed/cepxrml5RU0?rel=0" title="IN CANTA - Trailer" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <a class="yt" href="https://www.youtube.com/watch?v=cepxrml5RU0" data-yt="cepxrml5RU0" data-title="IN CANTA - Trailer" target="_blank" rel="noopener" data-i18n-aria="incanta.trailer.play" aria-label="Lire le trailer d'IN CANTA"><img src="./assets/incanta-trailer.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span></a>
             </div>
             <p class="trailer-lnk"><a class="mv-link" href="https://www.youtube.com/watch?v=cepxrml5RU0" target="_blank" rel="noopener" data-i18n="incanta.trailer.link">Voir le trailer sur YouTube</a></p>
             <div class="sgrd stagger">
@@ -503,6 +503,12 @@
                     <a href="https://twitter.com/Raksakoreko/status/2137562679933808977" target="_blank" rel="noopener" data-i18n="s42.video.link">Voir la vidéo de l'algorithme de tri sur X</a>
                 </blockquote>
             </div>
+            <div class="shot-one">
+                <figure class="shot">
+                    <button type="button" class="gi" data-shot="./assets/42-shot-push-swap.webp" aria-labelledby="cap-push-swap"><img src="./assets/42-shot-push-swap.webp" width="1520" height="1236" alt="" loading="lazy" decoding="async"></button>
+                    <figcaption id="cap-push-swap" data-i18n="s42.shot.ps">Les quatre stratégies de push_swap sur les mêmes 100 nombres</figcaption>
+                </figure>
+            </div>
             <div class="p42-video-cta"><a class="btn bp ripple-wrap" href="https://github.com/Raksa75/42/tree/main/Projets_42/04_PushSwap" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="s42.video.code">VOIR LE CODE DE PUSH_SWAP</span></a></div>
 
             <div class="sep" data-i18n="s42.sep.more">// AUTOUR DU CURSUS</div>
@@ -528,6 +534,26 @@
                     <div class="p42-tags"><span>read</span><span>ft_printf</span><span>Makefile</span></div>
                     <a class="p42-link" href="https://github.com/Raksa75/42/tree/main/Autre/Games/PFC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="s42.code">VOIR LE CODE</span></a>
                 </article>
+            </div>
+
+            <div class="sep" data-i18n="s42.sep.shots">// LE TESTEUR EN IMAGES</div>
+            <div class="shots stagger">
+                <figure class="shot">
+                    <button type="button" class="gi" data-shot="./assets/42-shot-menu.webp" aria-labelledby="cap-menu"><img src="./assets/42-shot-menu.webp" width="1472" height="1098" alt="" loading="lazy" decoding="async"></button>
+                    <figcaption id="cap-menu" data-i18n="s42.shot.menu">Le menu de la commande raksa</figcaption>
+                </figure>
+                <figure class="shot">
+                    <button type="button" class="gi" data-shot="./assets/42-shot-ok.webp" aria-labelledby="cap-ok"><img src="./assets/42-shot-ok.webp" width="1700" height="1117" alt="" loading="lazy" decoding="async"></button>
+                    <figcaption id="cap-ok" data-i18n="s42.shot.ok">get_next_line : tous les tests passent</figcaption>
+                </figure>
+                <figure class="shot">
+                    <button type="button" class="gi" data-shot="./assets/42-shot-errors.webp" aria-labelledby="cap-errors"><img src="./assets/42-shot-errors.webp" width="1700" height="1971" alt="" loading="lazy" decoding="async"></button>
+                    <figcaption id="cap-errors" data-i18n="s42.shot.err">Une Libft piégée : Norme, valeurs fausses, crash et fuites repérés</figcaption>
+                </figure>
+                <figure class="shot">
+                    <button type="button" class="gi" data-shot="./assets/42-shot-log.webp" aria-labelledby="cap-log"><img src="./assets/42-shot-log.webp" width="1700" height="1573" alt="" loading="lazy" decoding="async"></button>
+                    <figcaption id="cap-log" data-i18n="s42.shot.log">Le log : chaque vérification, valeur obtenue et valeur attendue</figcaption>
+                </figure>
             </div>
 
             <div class="sep" data-i18n="s42.sep.learn">// CE QUE J'Y APPRENDS</div>
