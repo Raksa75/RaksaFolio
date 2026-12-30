@@ -338,6 +338,9 @@ function initPage(id) {
         if (_built[id]) return;
         _built[id] = true;
         loadTweet();
+        const shots = $$('#page-42 [data-shot]');
+        const srcs = shots.map(b => b.dataset.shot);
+        shots.forEach((b, i) => { b.onclick = () => oLB(srcs, i); });
     }
 }
 
@@ -382,7 +385,24 @@ function loadFrames(page) {
 }
 function unloadFrames(page) {
     $$('iframe[data-src]', page).forEach(f => f.setAttribute('src', 'about:blank'));
+    $$('.yt-frame', page).forEach(f => f.remove());
 }
+
+// YouTube posters: play in place. YouTube refuses pages without a web address
+// (error 153), so on a local file the link simply opens the video on YouTube.
+$$('a[data-yt]').forEach(a => a.addEventListener('click', e => {
+    if (!/^https?:$/.test(location.protocol) || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.className = 'yt-frame';
+    f.title = a.dataset.title;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0`;
+    a.after(f);
+    f.focus();
+}));
 
 // The terminal lives on the About page and is moved to the Playground when needed
 function _moveConsole(toPageId) {
