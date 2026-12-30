@@ -52,7 +52,7 @@ const T = {
         'nav.welcome':       'Welcome',
         'nav.about':         'À propos',
         'hero.eyebrow':      'Game Design Portfolio',
-        'hero.sub':          'Étudiant en Game Design à <strong>LISAA Paris</strong>. Passionné par les <strong>systems</strong>, <strong>mécaniques</strong> et <strong>techniques</strong> autour du medium vidéoludique.',
+        'hero.sub':          'Game Designer formé à <strong>LISAA Paris</strong>, étudiant à <strong>42 Paris</strong>. Passionné par les <strong>systems</strong>, <strong>mécaniques</strong> et <strong>techniques</strong> autour du medium vidéoludique.',
         'hero.cta1':         '[ VOIR LES PROJETS ]',
         'hero.cta2':         '[ À PROPOS ]',
         'hero.scroll':       'SCROLL_DOWN',
@@ -183,7 +183,7 @@ const T = {
         's42.f3.d': "Compiler une librairie statique avec ar et des règles all, clean, fclean et re.",
         's42.f4.t': "NORME & PEER REVIEW",
         's42.f4.d': "Code conforme à la Norme (norminette), testé avec des testeurs de la communauté, puis évalué par d'autres étudiants.",
-        'about.bio': `<p>Je suis <strong>Nicolas "Raksakoreko" Zimmermann</strong>, étudiant en Game Design à la <strong>LISAA Paris</strong>. Ma passion pour le game design découle de mon background compétitif.</p><p>J'ai joué professionnellement <strong>CS:GO</strong> entre 2014 et 2016, puis à <strong>League of Legends</strong> où j'ai atteint le rang <strong>GrandMaster+ EUW</strong> depuis 2023. Aujourd'hui je travaille avec la <strong>Whatoubance</strong> (ex Fnatic, Aegis, Solary, Mihos Esports, GentleMates) sur <strong>TFT</strong>.</p><p>Vous trouverez ici des créations & concepts de jeux <strong>physiques</strong> (jeux de plateau, CCG, TCG, etc.) et <strong>"numériques"</strong> (Unreal, Unity, HTML/JS/CSS, voire Godot).</p><p>Côté programmation, je suis le tronc commun de <strong>42 Paris</strong> : des projets en C (<a href="#42">Libft, ft_printf...</a>) dont le code est sur <a href="https://github.com/Raksa75/42" target="_blank" rel="noopener">GitHub</a>.</p><p>Je suis également membre de <a href="https://mo5.com/fr/" target="_blank" rel="noopener" style="color:var(--v2);text-decoration:none;border-bottom:1px solid var(--v2)">MO5</a>, association française œuvrant à la conservation du patrimoine vidéoludique.</p>`,
+        'about.bio': `<p>Je suis <strong>Nicolas "Raksakoreko" Zimmermann</strong>, Game Designer formé à <strong>LISAA Paris</strong> et actuellement étudiant à <strong>42 Paris</strong>. Ma passion pour le game design découle de mon background compétitif.</p><p>J'ai joué professionnellement <strong>CS:GO</strong> entre 2014 et 2016, puis à <strong>League of Legends</strong> où j'ai atteint le rang <strong>GrandMaster+ EUW</strong> depuis 2023. Aujourd'hui je travaille avec la <strong>Whatoubance</strong> (ex Fnatic, Aegis, Solary, Mihos Esports, GentleMates) sur <strong>TFT</strong>.</p><p>Vous trouverez ici des créations & concepts de jeux <strong>physiques</strong> (jeux de plateau, CCG, TCG, etc.) et <strong>"numériques"</strong> (Unreal, Unity, HTML/JS/CSS, voire Godot).</p><p>Côté programmation, je suis le tronc commun de <strong>42 Paris</strong> : des projets en C (<a href="#42">Libft, ft_printf...</a>) dont le code est sur <a href="https://github.com/Raksa75/42" target="_blank" rel="noopener">GitHub</a>.</p><p>Je suis également membre de <a href="https://mo5.com/fr/" target="_blank" rel="noopener" style="color:var(--v2);text-decoration:none;border-bottom:1px solid var(--v2)">MO5</a>, association française œuvrant à la conservation du patrimoine vidéoludique.</p>`,
     },
     en: {
         /* Project pages: labels and extra content */
@@ -235,7 +235,7 @@ const T = {
         'nav.welcome':       'Welcome',
         'nav.about':         'About',
         'hero.eyebrow':      'Game Design Portfolio',
-        'hero.sub':          'Game Design student at <strong>LISAA Paris</strong>. Passionate about <strong>systems</strong>, <strong>mechanics</strong> and <strong>techniques</strong> around the video game medium.',
+        'hero.sub':          'Game Designer trained at <strong>LISAA Paris</strong>, student at <strong>42 Paris</strong>. Passionate about <strong>systems</strong>, <strong>mechanics</strong> and <strong>techniques</strong> around the video game medium.',
         'hero.cta1':         '[ SEE PROJECTS ]',
         'hero.cta2':         '[ ABOUT ]',
         'hero.scroll':       'SCROLL_DOWN',
@@ -295,7 +295,7 @@ const T = {
         'about.contact':     '// CONTACT',
         'about.competitive': '// COMPETITIVE',
         'about.mo5':         'I\'m also a member of <a href="https://mo5.com/fr/" target="_blank" rel="noopener" style="color:var(--v2);text-decoration:none;border-bottom:1px solid var(--v2)">MO5</a>, a French association dedicated to preserving video game heritage.',
-        'about.cv':          '[ DOWNLOAD CV ]',
+        'about.cv':          '[ DOWNLOAD CV (FR) ]',
 
         'ascend.home.desc':  'FPS speedrun video game - GDD + GCD. Role: Game Design.',
         'ascend.label':      'Speedrun · Parkour · FPS',
@@ -366,6 +366,6 @@ const T = {
         's42.f3.d': "Building a static library with ar and the all, clean, fclean and re rules.",
         's42.f4.t': "NORM & PEER REVIEW",
         's42.f4.d': "Code that follows the Norm (norminette), checked with community testers, then evaluated by other students.",
-        'about.bio': `<p>I am <strong>Nicolas "Raksakoreko" Zimmermann</strong>, a Game Design student at <strong>LISAA Paris</strong>. My passion for game design stems from my competitive background.</p><p>I played professionally in <strong>CS:GO</strong> from 2014 to 2016, then in <strong>League of Legends</strong> where I reached <strong>GrandMaster+ EUW</strong> since 2023. Today I work with <strong>Whatoubance</strong> (ex Fnatic, Aegis, Solary, Mihos Esports, GentleMates) on <strong>TFT</strong>.</p><p>Here you will find <strong>physical</strong> game creations &amp; concepts (board games, CCG, TCG, etc.) and <strong>"digital"</strong> ones (Unreal, Unity, HTML/JS/CSS or Godot).</p><p>On the programming side, I'm following the <strong>42 Paris</strong> common core: projects in C (<a href="#42">Libft, ft_printf...</a>), with the code on <a href="https://github.com/Raksa75/42" target="_blank" rel="noopener">GitHub</a>.</p><p>I'm also a member of <a href="https://mo5.com/fr/" target="_blank" rel="noopener" style="color:var(--v2);text-decoration:none;border-bottom:1px solid var(--v2)">MO5</a>, a French association dedicated to preserving video game heritage.</p>`,
+        'about.bio': `<p>I am <strong>Nicolas "Raksakoreko" Zimmermann</strong>, a Game Designer trained at <strong>LISAA Paris</strong> and currently a student at <strong>42 Paris</strong>. My passion for game design stems from my competitive background.</p><p>I played professionally in <strong>CS:GO</strong> from 2014 to 2016, then in <strong>League of Legends</strong> where I reached <strong>GrandMaster+ EUW</strong> since 2023. Today I work with <strong>Whatoubance</strong> (ex Fnatic, Aegis, Solary, Mihos Esports, GentleMates) on <strong>TFT</strong>.</p><p>Here you will find <strong>physical</strong> game creations &amp; concepts (board games, CCG, TCG, etc.) and <strong>"digital"</strong> ones (Unreal, Unity, HTML/JS/CSS or Godot).</p><p>On the programming side, I'm following the <strong>42 Paris</strong> common core: projects in C (<a href="#42">Libft, ft_printf...</a>), with the code on <a href="https://github.com/Raksa75/42" target="_blank" rel="noopener">GitHub</a>.</p><p>I'm also a member of <a href="https://mo5.com/fr/" target="_blank" rel="noopener" style="color:var(--v2);text-decoration:none;border-bottom:1px solid var(--v2)">MO5</a>, a French association dedicated to preserving video game heritage.</p>`,
     }
 };
