@@ -914,7 +914,11 @@ html:not(.light) .hero-title { filter: drop-shadow(0 0 34px rgba(168, 85, 247, .
 .p42-link::after { content: '→'; transition: transform .3s var(--ease-out); }
 .p42-link:hover { color: var(--cyan); }
 .p42-link:hover::after { transform: translateX(4px); }
-.tweet-wrap { display: flex; justify-content: center; margin-bottom: 48px; min-height: 120px; }
+.tweet-wrap { display: flex; justify-content: center; margin-bottom: 24px; min-height: 120px; }
+.tweet-wrap blockquote a { color: var(--v3); }
+.light .tweet-wrap blockquote a { color: var(--v2); }
+.p42-video-cta { display: flex; justify-content: center; margin-bottom: 64px; }
+.p42-video-cta svg { flex-shrink: 0; }
 
 .meta-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
 .meta-chip {
