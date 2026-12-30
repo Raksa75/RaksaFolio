@@ -291,9 +291,9 @@ function buildBalancingSheets(lang) {
 }
 
 
-/* ── LEAGUE FANTASY : lazy Twitter/X embed ──────── */
+/* ── 42 PARIS : lazy Twitter/X embed (push_swap video) ──────── */
 function loadTweet() {
-    const bq = $('#page-html-league-fantasy .twitter-tweet');
+    const bq = $('#page-42 .twitter-tweet');
     if (!bq) return;
     bq.dataset.theme = document.documentElement.classList.contains('light') ? 'light' : 'dark';
     if (window.twttr && window.twttr.widgets) { window.twttr.widgets.load(bq.parentNode); return; }
@@ -334,7 +334,7 @@ function initPage(id) {
         _built[id] = true;
         const doc = DOCS.find(d => d.id === 'sf');
         if (doc && doc.imgs) buildG('parastin-sf-gallery', doc.imgs, 'Silent Frame p.');
-    } else if (id === 'html-league-fantasy') {
+    } else if (id === '42') {
         if (_built[id]) return;
         _built[id] = true;
         loadTweet();
@@ -343,10 +343,10 @@ function initPage(id) {
 
 
 /* ── ROUTING ────────────────────────────────────── */
-const PAGES = ['home', 'docs', 'dd', 'incanta', 'concept', 'rulebook', 'cards', 'board', 'balancing', 'html', 'html-feedback', 'html-akira', 'html-echochase', 'html-league-fantasy', 'art', 'parastin', 'parastin-proto', 'parastin-sf', 'parastin-gdd', 'ascend', 'ascend-gdd', 'ascend-gcd', '42', 'about'];
+const PAGES = ['home', 'docs', 'dd', 'incanta', 'concept', 'rulebook', 'cards', 'board', 'balancing', 'html', 'html-feedback', 'html-akira', 'html-echochase', 'art', 'parastin', 'parastin-proto', 'parastin-sf', 'parastin-gdd', 'ascend', 'ascend-gdd', 'ascend-gcd', '42', 'about'];
 const NAV_PARENT = {
     dd: 'docs', concept: 'incanta', rulebook: 'incanta', cards: 'incanta', board: 'incanta', balancing: 'incanta',
-    'html-feedback': 'html', 'html-akira': 'html', 'html-echochase': 'html', 'html-league-fantasy': 'html',
+    'html-feedback': 'html', 'html-akira': 'html', 'html-echochase': 'html',
     'parastin-proto': 'parastin', 'parastin-sf': 'parastin', 'parastin-gdd': 'parastin',
     'ascend-gdd': 'ascend', 'ascend-gcd': 'ascend'
 };
