@@ -83,7 +83,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
         if (done) return;
         $('#intro-step-1').style.display = 'none';
         $('#intro-step-2').style.display = 'block';
-        for (const [id, txt] of [['type-name', 'N. ZIMMERMANN'], ['type-age', '25'], ['type-school', 'LISAA'], ['type-status', 'ONLINE']]) {
+        for (const [id, txt] of [['type-name', 'N. ZIMMERMANN'], ['type-age', '25'], ['type-school', '42 PARIS'], ['type-status', 'ONLINE']]) {
             await typeInto($('#' + id), txt, 32);
             if (done) return;
             await wait(140);
